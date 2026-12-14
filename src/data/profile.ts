@@ -5,7 +5,7 @@ export const profile = {
   email: 'WTEO030@e.ntu.edu.sg',
   site: 'https://dexterwenjieteo.github.io',
   description: 'Academic homepage of Dexter Wen Jie Teo, a Computer Engineering researcher at Nanyang Technological University working on spatiotemporal medical image analysis, robust segmentation, and medical AI.',
-  biography: 'I am a final-year Computer Engineering undergraduate at Nanyang Technological University, Singapore. My research focuses on medical image analysis, particularly spatiotemporal deep learning and robust segmentation. I have conducted research at Polytechnique Montréal and the University of Alberta, both in Canada, working on cardiac cine-MRI and multi-centre brain MRI analysis.',
+  biography: 'I am a final-year Computer Engineering undergraduate at Nanyang Technological University, Singapore, and currently a research intern at the University of Hong Kong. My research spans medical image analysis and machine learning, including native-space stroke lesion segmentation at NTU and the University of Alberta, spatiotemporal aortic segmentation and tracking at Polytechnique Montréal, and real-time sEMG/IMU decoding for prosthetic hand-pose control at HKU.',
   scholar: 'https://scholar.google.com/citations?user=NXlm0_UAAAAJ&hl=en',
   linkedin: 'https://www.linkedin.com/in/dexter-teo/',
   github: 'https://github.com/dexterwenjieteo',
