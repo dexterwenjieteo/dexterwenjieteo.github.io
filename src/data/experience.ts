@@ -1,11 +1,19 @@
 export const experience = [
   {
+    institution: 'The University of Hong Kong',
+    location: 'Hong Kong',
+    role: 'Research Intern',
+    period: 'Dec 2026 — Jan 2027',
+    supervisor: 'Prof. Andrew Luo',
+    description: 'Building a real-time wrist sEMG/IMU decoding pipeline for prosthetic hand-pose control, exploring in-context learning for cross-subject and sensor-placement generalization.',
+  },
+  {
     institution: 'Nanyang Technological University',
     location: 'Singapore',
     role: 'Final Year Project Researcher',
     period: 'Aug 2026 — Present',
-    supervisor: 'Assoc. Prof. Qian Kemao',
-    description: 'Investigating native-space T1-weighted MRI stroke lesion segmentation, with a focus on small-lesion sensitivity and segmentation boundary accuracy.',
+    supervisor: 'Prof. Qian Kemao',
+    description: 'Extending University of Alberta research for ISLES 2026 on native-space T1-weighted MRI stroke lesion segmentation. Investigating data augmentation, loss functions, and multiscale deep supervision to improve small-lesion detection sensitivity and boundary accuracy.',
   },
   {
     institution: 'University of Alberta',
@@ -13,7 +21,7 @@ export const experience = [
     role: 'Mitacs Globalink Research Intern',
     period: 'Jun — Aug 2026',
     supervisor: 'Prof. Kumaradevan Punithakumar',
-    description: 'Developed on-the-fly 3D CarveMix augmentation for native-space stroke MRI. Evaluated MedNeXt architectures across 1,453 multi-site scans, achieving a 0.018 Dice score improvement across stroke cohorts. Placed 4th in the ISLES 2026 Challenge, as announced at the MICCAI 2026 SWITCH+ workshop.',
+    description: 'Engineered an on-the-fly 3D CarveMix augmentation engine that dynamically synthesized acute stroke lesion placements in native T1-weighted MRI. Evaluated 3D MedNeXt architectures across 1,453 multi-site scans, achieving a 0.018 Dice score gain across acute, subacute, and chronic cohorts. Placed 4th in the ISLES 2026 Challenge at MICCAI 2026, as announced at the SWITCH+ workshop.',
   },
   {
     institution: 'Polytechnique Montréal',
@@ -21,6 +29,6 @@ export const experience = [
     role: 'Research Intern',
     period: 'Jan — May 2026',
     supervisor: 'Prof. Hervé Lombaert',
-    description: 'Developed semi-supervised spatiotemporal distillation for aortic segmentation and tracking in cardiac cine-MRI. Evaluated on 437 patient scans, achieving 92.3% normalized surface Dice at a 1 mm tolerance and reducing sequence-wide structural anomalies by more than 56% compared with a 2D nnU-Net baseline.',
+    description: 'Selected as one of 25 students annually for the PolyMTL Research Scholarship supporting a research internship. Developed a semi-supervised spatiotemporal distillation framework in PyTorch/MONAI for aortic segmentation and tracking in cardiac cine-MRI. Validated on 437 patient scans, achieving 92.3% normalized surface Dice at a 1 mm tolerance and reducing sequence-wide structural anomalies by over 56% compared with a 2D nnU-Net baseline.',
   },
 ];
